@@ -1,0 +1,2 @@
+# projetolinuxtips-
+aprendendo python
